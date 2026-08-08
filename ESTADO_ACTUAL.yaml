@@ -1,0 +1,55 @@
+# =====================================================================
+# MEMORIA DE AVANCE Y ESTADO ACTUAL DEL SISTEMA (ESTADO_ACTUAL.YAML)
+# Sirve como persistencia de contexto para agentes autónomos y nuevas sesiones
+# =====================================================================
+
+metadata:
+  workspace_root: "C:\\Personal"
+  fecha_ultima_actualizacion: "2026-08-08"
+  modelo_actual: "opencode / gemini-3.5-flash-lite"
+  version_sistema: "2.0"
+
+historial_hitos_completados:
+  - hito: "Auditoría y propuesta de reorganización estructural"
+    descripcion: "Análisis completo de C:\\Personal y diseño de nueva arquitectura jerárquica por verticales."
+  - hito: "Protección de activos críticos"
+    descripcion: "Se preservó intacta la carpeta 'Manual_Omega_Claude' y se consolidó la versión más reciente del CRM de FlikiCookie."
+  - hito: "Gestión de elementos obsoletos y revisión"
+    descripcion: "Creación de la carpeta 'para Revisión', traslado de archivos temporales (~$), zips antiguos de FlikiCookie y accesos directos (Odysseus)."
+  - hito: "Limpieza profunda de bots y herramientas incompatibles"
+    descripcion: "Eliminación completa de scripts de agentes locales antiguos (agente.ps1) y borrado total de restos de Ollama y Clawdbot del sistema."
+  - hito: "Elaboración de Mapas y Prompts"
+    descripcion: "Creación de 'MAPA_DE_NAVEGACION.md' y redacción de prompts para infografía en Nanobanana 2 (Mapa mental de carpetas y mapa conceptual comercial de los 5 prioritarios)."
+  - hito: "Migración y Localización de ClaimReady"
+    descripcion: "Migración y traducción completa al español de la herramienta web ClaimReady, adaptada al negocio de corretaje de seguros."
+  - hito: "Integración de prompt-to-film"
+    descripcion: "Clonación e integración del motor autónomo prompt-to-film (autopilot P0-P7, story-director, shot-director) dentro de agent-skills/06_Multimedia_Imagen_y_Video/prompt-to-film/."
+
+proyectos_prioritarios:
+  1_manual_omega_due_diligence:
+    estado: "Activo / Documentado"
+    activo_principal: "SDK de Python, manuscrito v10.0 y reportes forenses"
+  2_flikicookie_ecosystem:
+    estado: "Consolidado"
+    activo_principal: "flikicookie_App_3.0 y versión maestra ZIP"
+  3_infoproductos_y_pwas:
+    estado: "Listo para distribución"
+    activo_principal: "17+ herramientas PWA y plantillas de Notion"
+  4_correduria_comercial_y_seguros:
+    estado: "En curso"
+    activo_principal: "SCOs de commodities (Urea, Aluminio, Azúcar) y pólizas IUL (Panamerican)"
+  5_contenido_y_editorial:
+    estado: "En marcha"
+    activo_principal: "Canal YouTube 'Pioneros IA', novela 'Silas Vane' y cuentos 'Valentino'"
+
+skills_y_pipeline_multimedia:
+  ubicacion: "C:\\Personal\\08_Agent_Skills\\06_Multimedia_Imagen_y_Video\\"
+  componentes:
+    - "ai-film-director (Orquestador 7 fases)"
+    - "banana-pro-director (Gestión de imágenes y Mode 0 face locks)"
+    - "cinema-worldbuilder (Seedance 2.0 prompts y gramática cinemática)"
+    - "video-qa (Control de calidad y detección de drift por ffmpeg)"
+
+proximos_pasos_sugeridos:
+  - "Iniciar ejecución del pipeline en una nueva sesión cargando 'ESTADO_ACTUAL.yaml' como contexto inicial."
+  - "Seleccionar el primer proyecto prioritario para iniciar la generación de activos o automatización con las Agent Skills."
