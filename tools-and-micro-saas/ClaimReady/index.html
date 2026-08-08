@@ -250,10 +250,24 @@ const DATA = {
       ["Guarda los detalles de asistencia médica y la línea de emergencia 24/7","Algunos tratamientos exigen preautorización; ese número telefónico es tu primer contacto antes de pagar."],
       ["Documenta cualquier demora o cancelación con el aviso oficial de la aerolínea y marcas de tiempo","El respaldo documental —y no tu memoria— es sobre lo que se construye el reembolso por retraso."],
     ]
+  },
+  medical:{
+    label:"Asistencia Médica Internacional", emoji:"🏥",
+    blurb:"Salud internacional y gastos médicos mayores — hospitalizaciones, cirugías, emergencias y reembolsos.",
+    items:[
+      ["Solicita preautorización médica antes de cualquier internación o procedimiento no urgente","La gran mayoría de pólizas internacionales exige preautorización para hospitalizaciones y cirugías programadas. Omitirlo puede resultar en penalizaciones severas o rechazo total."],
+      ["Obtén del médico un informe clínico detallado con diagnóstico y códigos CIE-10","Las aseguradoras rechazan reembolsos si el diagnóstico es ambiguo o si no demuestra claramente que no se trata de una condición preexistente no declarada."],
+      ["Exige facturas fiscales desglosadas por concepto y comprobantes de pago originales","Las aseguradoras no pagan sobre recibos globales o estimados ('facturas globales sin detalle'). Cada cargo médico, de farmacia o laboratorio debe estar individualizado."],
+      ["Conserva siempre la receta médica original y las órdenes de exámenes de laboratorio o imagenología","Sin la prescripción médica previa, la compra de farmacia o los estudios de alta complejidad se consideran gastos no justificados médicamente."],
+      ["Solicita la historia clínica completa de urgencias si fuiste atendido por una emergencia médica","El departamento médico auditor revisará los antecedentes inmediatos para descartar exclusiones de póliza o preexistencias ocultas."],
+      ["Respeta estrictamente el plazo límite para presentar tu solicitud de reembolso (usualmente 30 a 90 días)","Presentar la documentación fuera del plazo contractual establecido en las Condiciones Generales extingue el derecho al reembolso sin excepción."],
+      ["Conserva partes de vuelo, certificados y facturas de hotel en caso de evacuación médica o acompañante","Estos beneficios especiales de pólizas internacionales requieren aprobación por escrito y comprobantes logísticos exactos para activar el desembolso."],
+      ["Declara si cuentas con otro seguro médico concurrente (Coordinación de Beneficios)","Las pólizas internacionales exigen informar sobre la concurrencia de seguros públicos o privados para aplicar la proporción correspondiente de pago."],
+    ]
   }
 };
 
-const order = ["valuables","renters","auto","travel"];
+const order = ["valuables","renters","auto","travel","medical"];
 const tabsEl = document.getElementById("tabs");
 const itemsEl = document.getElementById("items");
 const titleEl = document.getElementById("panelTitle");
