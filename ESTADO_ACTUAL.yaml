@@ -21,7 +21,7 @@ historial_hitos_completados:
   - hito: "Elaboración de Mapas y Prompts"
     descripcion: "Creación de 'MAPA_DE_NAVEGACION.md' y redacción de prompts para infografía en Nanobanana 2 (Mapa mental de carpetas y mapa conceptual comercial de los 5 prioritarios)."
   - hito: "Migración y Localización de ClaimReady"
-    descripcion: "Migración y traducción completa al español de la herramienta web ClaimReady, adaptada al negocio de corretaje de seguros."
+    descripcion: "Migración y traducción al español de ClaimReady, incluyendo una nueva categoría para Asistencia Médica Internacional según estándares de pólizas de salud globales."
   - hito: "Integración de prompt-to-film"
     descripcion: "Clonación e integración del motor autónomo prompt-to-film (autopilot P0-P7, story-director, shot-director) dentro de agent-skills/06_Multimedia_Imagen_y_Video/prompt-to-film/."
 
