@@ -22,8 +22,8 @@ historial_hitos_completados:
     descripcion: "Creación de 'MAPA_DE_NAVEGACION.md' y redacción de prompts para infografía en Nanobanana 2 (Mapa mental de carpetas y mapa conceptual comercial de los 5 prioritarios)."
   - hito: "Migración y Localización de ClaimReady"
     descripcion: "Migración y traducción al español de ClaimReady, incluyendo una nueva categoría para Asistencia Médica Internacional según estándares de pólizas de salud globales."
-  - hito: "Integración del Repositorio de David Ondrej (davidondrej/skills)"
-    descripcion: "Incorporación del conjunto completo de skills de David Ondrej (agent-orchestration, research-and-web, thinking-and-docs, skill-authoring, ops-and-setup) para potenciar la investigación web, YouTube y flujos multi-agente."
+  - hito: "Creación del Plan de Acción de 7 Días (Cash-First)"
+    descripcion: "Diseño y despliegue del blueprint operacional de 7 días (plan-accion-7-dias.md) para el lanzamiento de una agencia de automatización con IA basada en el método de Sandy Lee."
 
 proyectos_prioritarios:
   1_manual_omega_due_diligence:
